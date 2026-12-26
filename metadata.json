@@ -1,0 +1,6 @@
+{
+  "name": "Maris Dental",
+  "description": "Calm, modern coastal dental clinic featuring preventive, cosmetic, restorative, and orthodontic care with online appointment booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
